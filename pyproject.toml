@@ -8,6 +8,7 @@ dependencies = [
 
 [project.scripts]
 append_to_md = "append_to_md.append_to_md:append_to_md"
+remind_in_md = "append_to_md.append_to_md:remind_in_md"
 
 [build-system]
 requires = ["flit_core<4"]
