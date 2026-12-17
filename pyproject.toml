@@ -1,0 +1,14 @@
+[project]
+name = "append_to_md"
+version = "0.0.1"
+description = "Appends the given string to the specified markdown file, as a bullet point"
+dependencies = [
+    "click>=8.1",
+]
+
+[project.scripts]
+append_to_md = "append_to_md.append_to_md:append_to_md"
+
+[build-system]
+requires = ["flit_core<4"]
+build-backend = "flit_core.buildapi"
